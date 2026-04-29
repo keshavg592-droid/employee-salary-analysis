@@ -1,0 +1,47 @@
+  name department  salary  experience
+0    A         HR   30000           2
+1    B         IT   60000           5
+2    C         IT   65000           6
+3    D         HR   32000           3
+4    E    Finance   70000           7
+
+(8, 4)
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 8 entries, 0 to 7
+Data columns (total 4 columns):
+ #   Column      Non-Null Count  Dtype 
+---  ------      --------------  ----- 
+ 0   name        8 non-null      object
+ 1   department  8 non-null      object
+ 2   salary      8 non-null      int64 
+ 3   experience  8 non-null      int64 
+dtypes: int64(2), object(2)
+memory usage: 384.0+ bytes
+None
+
+Average Salary per Department:
+department
+Finance    71000.000000
+HR         31000.000000
+IT         61000.000000
+Name: salary, dtype: float64
+
+Employee Count per Department:
+department
+Finance    2
+HR         3
+IT         3
+dtype: int64
+
+Highest Salary per Department:
+department
+Finance    72000
+HR         32000
+IT         65000
+Name: salary, dtype: int64
+
+High Earners:
+  name department  salary  experience  salary_diff
+2    C         IT   65000           6  4000.000000
+3    D         HR   32000           3  1000.000000
+5    F    Finance   72000           8  1000.000000
